@@ -1,7 +1,7 @@
 public class Horse extends Djur {
     private double höjd;
 
-    public Horse(String namn, double höjd) {
+        public Horse(String namn, double höjd) {
         super(namn);
         this.höjd = höjd;
     }
